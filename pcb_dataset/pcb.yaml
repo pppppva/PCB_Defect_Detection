@@ -1,0 +1,7 @@
+# DeepPCB Dataset for YOLOv8
+path: D:/Desktop/Project/Python_Project/PCB_Defect_Detection/pcb_dataset
+train: images/train
+val: images/val
+
+nc: 6
+names: ['open', 'short', 'mousebite', 'spur', 'copper', 'pin-hole']
